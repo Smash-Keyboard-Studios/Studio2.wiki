@@ -7,7 +7,7 @@ This is the foundation of AI for other developers to build off of.
 
 
 <details>
-<summary>Variables and events code explanations</summary>
+<summary>Variables</summary>
 
 ## Variables
 
@@ -38,6 +38,11 @@ This controls the AI Thinking. To change the value, use the ChangeState(AIState 
 protected NavMeshAgent agent
 ```
 It is a reference to the attached NavMeshAgent. This is currently used to set the agent's speed.
+
+</details>
+
+<details>
+<summary>Events</summary>
 
 ## Events
 
