@@ -5,11 +5,10 @@ This is the foundation of AI for other developers to build off of.
 > Located at Assets > Programming > Enemies > Core > AIBase. It also contains the **AIState** and **AITier**.
 
 
+## Variables
 
 <details>
-<summary>Variables</summary>
-
-## Variables
+<summary>Variable explanations</summary>
 
 ```csharp
 [SerializeField]
@@ -41,10 +40,10 @@ It is a reference to the attached NavMeshAgent. This is currently used to set th
 
 </details>
 
-<details>
-<summary>Events</summary>
-
 ## Events
+<details>
+<summary>Event explanations</summary>
+
 
 ```csharp
 public delegate void EntityEventHandler(Transform EntityTransform)
